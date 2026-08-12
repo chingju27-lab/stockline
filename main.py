@@ -95,9 +95,9 @@ def handle_message(event):
                     temp_file_path = temp_file.name
                     sample_doc = client.files.upload(file=temp_file_path)
                     prompt = "請給專業建議!"               
-                # gemini-3.6-flash
+                # gemini-3-flash-preview
                 completion = client.models.generate_content(
-                                    model="gemini-3.6-flash",
+                                    model="gemini-3-flash-preview",
                                     contents=[sample_doc, prompt],
                                     config=generation_config).text
             # 取得生成結果
